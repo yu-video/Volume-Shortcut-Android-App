@@ -2,7 +2,7 @@
   <img src="volumeapp.png" width="200" alt="Volume Shortcut Icon">
 </p>
 
-# Volume Shortcut
+# Volume Shortcut Android App
 
 A lightweight, ad-free one-tap volume panel shortcut for Android. Opens the native system volume slider immediately without pressing physical volume buttons, using zero background services or standby battery.
 
